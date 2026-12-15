@@ -1,0 +1,21 @@
+product_id,product_name,category,price,quantity,reorder_level,supplier,stock_status,inventory_value
+P001,Milk,Dairy,220,112,43,Supplier A,Available,24640
+P002,Bread,Bakery,120,189,49,Supplier B,Available,22680
+P003,Rice,Grains,350,102,57,Supplier B,Available,35700
+P004,Cooking Oil,Grocery,550,24,21,Supplier B,Available,13200
+P005,Eggs,Dairy,300,116,40,Supplier A,Available,34800
+P006,Sugar,Grocery,180,81,52,Supplier B,Available,14580
+P007,Tea,Beverages,450,198,31,Supplier A,Available,89100
+P008,Flour,Grains,160,30,41,Supplier B,Low Stock,4800
+P009,Butter,Dairy,280,112,44,Supplier C,Available,31360
+P010,Cheese,Dairy,400,131,46,Supplier C,Available,52400
+P011,Yogurt,Dairy,150,84,47,Supplier A,Available,12600
+P012,Juice,Beverages,200,97,35,Supplier C,Available,19400
+P013,Biscuits,Snacks,100,126,34,Supplier C,Available,12600
+P014,Soap,Personal Care,130,109,22,Supplier B,Available,14170
+P015,Shampoo,Personal Care,500,113,56,Supplier A,Available,56500
+P016,Coffee,Beverages,650,161,26,Supplier B,Available,104650
+P017,Salt,Grocery,80,140,40,Supplier B,Available,11200
+P018,Pasta,Grains,180,159,28,Supplier B,Available,28620
+P019,Lentils,Grains,250,62,58,Supplier B,Available,15500
+P020,Water,Beverages,60,11,37,Supplier B,Low Stock,660

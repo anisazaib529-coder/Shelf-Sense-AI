@@ -1,0 +1,24 @@
+product_id,product_name,category,price
+1,Milk,Dairy,220
+2,Bread,Bakery,100
+3,Rice,Grains,280
+4,Cooking Oil,Grocery,550
+5,Eggs,Dairy,300
+6,Sugar,Grocery,160
+7,Tea,Beverages,450
+8,Flour,Grains,140
+9,Butter,Dairy,350
+10,Cheese,Dairy,420
+11,Yogurt,Dairy,180
+12,Juice,Beverages,200
+13,Biscuits,Snacks,100
+14,Soap,Personal Care,120
+15,Shampoo,Personal Care,450
+16,Coffee,Beverages,600
+17,Salt,Grocery,80
+18,Pasta,Grains,180
+19,Lentils,Grains,250
+20,Water,Beverages,100
+21,Pickle,Condiments,250
+22,Jam,Spreads,300
+23,Nutella,Spreads,950
